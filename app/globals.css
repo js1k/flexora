@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+	--color-brand: #39e7ff;
+	--color-brand-dark: #7c3cff;
+	--color-soft: rgba(57, 231, 255, 0.12);
+	--color-neon-pink: #ff4fd8;
+	--color-deep-space: #050816;
+}
+
+@layer base {
+	* {
+		box-sizing: border-box;
+	}
+
+	html {
+		min-width: 320px;
+	}
+
+	body {
+		@apply antialiased;
+		background-color: #050816;
+		color: #ffffff;
+		background-image:
+			radial-gradient(circle at 18% 12%, rgba(57, 231, 255, 0.22), transparent 32rem),
+			radial-gradient(circle at 82% 18%, rgba(255, 79, 216, 0.18), transparent 30rem),
+			radial-gradient(circle at 50% 82%, rgba(124, 60, 255, 0.2), transparent 34rem),
+			linear-gradient(rgba(57, 231, 255, 0.055) 1px, transparent 1px),
+			linear-gradient(90deg, rgba(57, 231, 255, 0.055) 1px, transparent 1px);
+		background-attachment: fixed;
+		background-size: auto, auto, auto, 36px 36px, 36px 36px;
+	}
+
+	::selection {
+		@apply bg-brand text-slate-950;
+	}
+
+	a {
+		@apply no-underline;
+	}
+
+	button,
+	input {
+		font: inherit;
+	}
+}
